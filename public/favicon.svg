@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="badgeClipFav">
+      <rect x="2" y="2" width="96" height="96" rx="24" />
+    </clipPath>
+  </defs>
+  <rect x="2" y="2" width="96" height="96" rx="24" fill="#0B0F19" />
+  <polygon points="62,2 98,2 98,38" fill="#2E5EFF" clip-path="url(#badgeClipFav)" />
+  <text x="42" y="72" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="800"
+        font-size="58" letter-spacing="-1" fill="#F6F5F1" text-anchor="middle">D</text>
+</svg>
