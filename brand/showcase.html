@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DEKLOW — Brand Identity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B0F19;
+    --navy-soft:#121729;
+    --offwhite:#F6F5F1;
+    --white:#FFFFFF;
+    --blue:#2E5EFF;
+    --line: rgba(11,15,25,0.08);
+    --line-dark: rgba(246,245,241,0.12);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+    background:var(--offwhite);
+    color:var(--navy);
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  header.hero{
+    padding:96px 32px 72px;
+    background:var(--navy);
+    color:var(--offwhite);
+    text-align:center;
+  }
+  header.hero .mark{margin-bottom:28px;}
+  header.hero h1{
+    font-size:15px;
+    letter-spacing:6px;
+    font-weight:600;
+    text-transform:uppercase;
+    color:rgba(246,245,241,0.55);
+    margin:0 0 12px;
+  }
+  header.hero p{
+    font-size:19px;
+    font-weight:400;
+    color:rgba(246,245,241,0.8);
+    max-width:520px;
+    margin:0 auto;
+    line-height:1.55;
+  }
+  section{padding:64px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .section-label{
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:var(--blue);
+    margin:0 0 10px;
+  }
+  .section-title{
+    font-size:26px;
+    font-weight:700;
+    letter-spacing:-0.5px;
+    margin:0 0 40px;
+  }
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+  .panel{
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px 40px;
+    min-height:220px;
+  }
+  .panel.light{background:var(--white);border:1px solid var(--line);}
+  .panel.dark{background:var(--navy);}
+  .panel img, .panel svg{max-width:260px;width:100%;height:auto;}
+  .caption{
+    margin-top:16px;
+    font-size:13px;
+    color:rgba(11,15,25,0.5);
+    text-align:center;
+    letter-spacing:0.2px;
+  }
+  .icon-row{display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap;justify-content:center;padding:60px 40px;}
+  .icon-row .item{display:flex;flex-direction:column;align-items:center;gap:14px;}
+  .icon-row .item span{font-size:12px;color:rgba(11,15,25,0.45);}
+  .swatches{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;}
+  .swatch{
+    flex:1;min-width:160px;
+    border-radius:12px;
+    padding:20px;
+    display:flex;flex-direction:column;justify-content:space-between;
+    height:110px;
+    border:1px solid var(--line);
+  }
+  .swatch .name{font-size:13px;font-weight:700;}
+  .swatch .hex{font-size:12px;font-family:monospace;opacity:0.75;}
+  .cards{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;}
+  .biz-card{
+    width:336px;height:192px;
+    border-radius:14px;
+    padding:28px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 20px 45px rgba(11,15,25,0.18);
+  }
+  .biz-card.front{background:var(--navy);color:var(--offwhite);}
+  .biz-card.back{background:var(--white);color:var(--navy);border:1px solid var(--line);}
+  .biz-card .corner-cut{
+    position:absolute;top:0;right:0;
+    width:0;height:0;
+    border-style:solid;
+    border-width:0 46px 46px 0;
+    border-color:transparent var(--blue) transparent transparent;
+  }
+  .biz-card .bc-icon{position:absolute;top:24px;left:24px;width:34px;height:34px;}
+  .biz-card .bc-word{position:absolute;top:24px;left:70px;font-weight:800;font-size:17px;letter-spacing:-0.5px;}
+  .biz-card.front .bc-name{position:absolute;bottom:28px;left:28px;font-size:17px;font-weight:700;}
+  .biz-card.front .bc-role{position:absolute;bottom:12px;left:28px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:rgba(246,245,241,0.55);}
+  .biz-card.back .bc-contact{position:absolute;bottom:26px;left:28px;font-size:11.5px;line-height:1.9;color:rgba(11,15,25,0.7);}
+  .biz-card.back .bc-tag{position:absolute;top:90px;left:28px;font-size:13px;font-weight:600;letter-spacing:-0.2px;max-width:220px;line-height:1.4;}
+
+  .tab-mock{
+    background:#e7e7e4;border-radius:10px 10px 0 0;
+    padding:10px 14px 0;
+    display:inline-flex;align-items:center;gap:8px;
+    box-shadow:0 -2px 0 var(--line) inset;
+  }
+  .tab-mock .tab{
+    background:var(--white);
+    border-radius:8px 8px 0 0;
+    padding:8px 16px;
+    display:flex;align-items:center;gap:8px;
+    font-size:12px;color:rgba(11,15,25,0.7);
+  }
+  .tab-mock .tab img{width:16px;height:16px;}
+  .fav-scale{display:flex;align-items:center;gap:48px;flex-wrap:wrap;justify-content:center;padding:40px;}
+  .fav-scale .item{display:flex;flex-direction:column;align-items:center;gap:10px;}
+  .fav-scale .item span{font-size:12px;color:rgba(11,15,25,0.45);}
+  footer{padding:48px 32px;text-align:center;font-size:12px;color:rgba(11,15,25,0.4);}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="mark">
+    <svg width="72" height="72" viewBox="0 0 100 100" aria-hidden="true">
+      <defs><clipPath id="hc"><rect x="6" y="6" width="88" height="88" rx="20"/></clipPath></defs>
+      <rect x="6" y="6" width="88" height="88" rx="20" fill="#F6F5F1"/>
+      <polygon points="58,6 94,6 94,42" fill="#2E5EFF" clip-path="url(#hc)"/>
+      <text x="45" y="67" font-family="Inter, sans-serif" font-weight="800" font-size="48" letter-spacing="-1" fill="#0B0F19" text-anchor="middle">D</text>
+    </svg>
+  </div>
+  <h1>Brand Identity</h1>
+  <p>DEKLOW — custom websites &amp; applications for teams who move with precision. A quiet, geometric mark built for international B2B software.</p>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <p class="section-label">01 — Palette</p>
+    <h2 class="section-title">Color System</h2>
+    <div class="swatches">
+      <div class="swatch" style="background:#0B0F19;color:#F6F5F1;">
+        <span class="name">Deep Navy</span><span class="hex">#0B0F19</span>
+      </div>
+      <div class="swatch" style="background:#F6F5F1;color:#0B0F19;">
+        <span class="name">Warm Off-White</span><span class="hex">#F6F5F1</span>
+      </div>
+      <div class="swatch" style="background:#2E5EFF;color:#F6F5F1;">
+        <span class="name">Electric Blue</span><span class="hex">#2E5EFF</span>
+      </div>
+      <div class="swatch" style="background:#FFFFFF;color:#0B0F19;">
+        <span class="name">Pure White</span><span class="hex">#FFFFFF</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">02 — Primary Lockup</p>
+    <h2 class="section-title">Logo on Light &amp; Dark</h2>
+    <div class="grid-2">
+      <div>
+        <div class="panel light" id="wordmark-light-slot"></div>
+        <p class="caption">Primary logo — white background</p>
+      </div>
+      <div>
+        <div class="panel dark" id="wordmark-dark-slot"></div>
+        <p class="caption">Primary logo — dark background</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">03 — Monogram</p>
+    <h2 class="section-title">Standalone Icon</h2>
+    <div class="grid-2">
+      <div class="panel light">
+        <div class="icon-row" style="padding:0;">
+          <div class="item"><div id="icon-lg-light" style="width:120px;height:120px;"></div></div>
+        </div>
+      </div>
+      <div class="panel dark">
+        <div class="icon-row" style="padding:0;">
+          <div class="item"><div id="icon-lg-dark" style="width:120px;height:120px;"></div></div>
+        </div>
+      </div>
+    </div>
+    <p class="caption">The corner cut is the brand's single recurring motif — a quiet diagonal break suggesting ascent, used consistently across every touchpoint.</p>
+  </section>
+
+  <section>
+    <p class="section-label">04 — Stationery</p>
+    <h2 class="section-title">Business Card Mockup</h2>
+    <div class="cards">
+      <div class="biz-card front">
+        <div class="corner-cut"></div>
+        <div class="bc-icon" id="bc-icon-front"></div>
+        <div class="bc-word">DEKLOW</div>
+        <div class="bc-name">Mariana Souza</div>
+        <div class="bc-role">Founder &amp; Product Lead</div>
+      </div>
+      <div class="biz-card back">
+        <div class="corner-cut"></div>
+        <div class="bc-icon" id="bc-icon-back"></div>
+        <div class="bc-word">DEKLOW</div>
+        <div class="bc-tag">Custom websites &amp; applications, built with precision.</div>
+        <div class="bc-contact">
+          hello@deklow.com<br/>
+          deklow.com &nbsp;·&nbsp; São Paulo — Remote
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">05 — Favicon</p>
+    <h2 class="section-title">Small-Scale Legibility</h2>
+    <div class="tab-mock" style="margin-bottom:32px;">
+      <div class="tab"><img id="fav-tab-img" src="" alt="" /> deklow.com</div>
+    </div>
+    <div class="fav-scale">
+      <div class="item"><div id="fav-32" style="width:32px;height:32px;"></div><span>32 × 32</span></div>
+      <div class="item"><div id="fav-24" style="width:24px;height:24px;"></div><span>24 × 24</span></div>
+      <div class="item"><div id="fav-16" style="width:16px;height:16px;"></div><span>16 × 16</span></div>
+    </div>
+  </section>
+
+</div>
+
+<footer>DEKLOW Brand Identity — concept system, v1</footer>
+
+<script>
+const ICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs><clipPath id="c{ID}"><rect x="6" y="6" width="88" height="88" rx="20"/></clipPath></defs>
+  <rect x="6" y="6" width="88" height="88" rx="20" fill="{BG}"/>
+  <polygon points="58,6 94,6 94,42" fill="#2E5EFF" clip-path="url(#c{ID})"/>
+  <text x="45" y="67" font-family="Inter, sans-serif" font-weight="800" font-size="48" letter-spacing="-1" fill="{FG}" text-anchor="middle">D</text>
+</svg>`;
+
+function icon(id, bg, fg){ return ICON_SVG.replaceAll('{ID}', id).replaceAll('{BG}', bg).replaceAll('{FG}', fg); }
+
+const WORDMARK = (badgeBg, textFg, id) => `<svg viewBox="0 0 320 80" width="100%" height="auto">
+  <defs><clipPath id="w${id}"><rect x="6" y="6" width="68" height="68" rx="15"/></clipPath></defs>
+  <rect x="6" y="6" width="68" height="68" rx="15" fill="${badgeBg}"/>
+  <polygon points="47,6 74,6 74,33" fill="#2E5EFF" clip-path="url(#w${id})"/>
+  <text x="40" y="55" font-family="Inter, sans-serif" font-weight="800" font-size="38" letter-spacing="-0.8" fill="${textFg==='#0B0F19' ? '#F6F5F1' : '#0B0F19'}" text-anchor="middle">D</text>
+  <text x="94" y="53" font-family="Inter, sans-serif" font-weight="700" font-size="40" letter-spacing="-1" fill="${textFg}">DEKLOW</text>
+</svg>`;
+
+document.getElementById('wordmark-light-slot').innerHTML = WORDMARK('#0B0F19', '#0B0F19', 'l');
+document.getElementById('wordmark-dark-slot').innerHTML = WORDMARK('#F6F5F1', '#F6F5F1', 'd');
+
+document.getElementById('icon-lg-light').innerHTML = icon('il', '#0B0F19', '#F6F5F1');
+document.getElementById('icon-lg-dark').innerHTML = icon('id', '#F6F5F1', '#0B0F19');
+
+document.getElementById('bc-icon-front').innerHTML = icon('bf', '#F6F5F1', '#0B0F19');
+document.getElementById('bc-icon-back').innerHTML = icon('bb', '#0B0F19', '#F6F5F1');
+
+document.getElementById('fav-32').innerHTML = icon('f32', '#0B0F19', '#F6F5F1');
+document.getElementById('fav-24').innerHTML = icon('f24', '#0B0F19', '#F6F5F1');
+document.getElementById('fav-16').innerHTML = icon('f16', '#0B0F19', '#F6F5F1');
+
+const favBlob = new Blob([icon('ftab', '#0B0F19', '#F6F5F1')], {type: 'image/svg+xml'});
+document.getElementById('fav-tab-img').src = URL.createObjectURL(favBlob);
+</script>
+
+</body>
+</html>
