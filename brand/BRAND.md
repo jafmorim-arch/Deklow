@@ -85,15 +85,14 @@ curvas (outline) para garantir renderização idêntica em qualquer ambiente.
 
 ## 7. Símbolo
 
-O símbolo é uma seta ascendente sólida, em gradiente indigo, saindo de um
-feixe de linhas finas — como penas ou um rastro — que se abre para trás e
-para baixo. A seta é o "decolar" em movimento; as linhas são o impulso que a
-antecede, dando à marca uma sensação orgânica junto da geometria dura da
-seta. Nunca ícone literal de foguete ou avião — apenas a sugestão de
-movimento e ascensão.
+O símbolo é uma seta ascendente sólida em gradiente indigo, que nasce de um
+par de folhas/asas entrelaçadas e um pequeno nó — como se a marca brotasse
+de uma forma orgânica antes de decolar. A seta é o "decolar" em movimento; as
+folhas e o nó são a raiz orgânica que a antecede. Nunca ícone literal de
+foguete ou avião — apenas a sugestão de crescimento e ascensão.
 
 O contraste é proposital: a seta é sólida, angular, direta (confiança); as
-linhas finas são orgânicas, translúcidas, em leque (energia, movimento). É o
+folhas e o traço fino do nó são orgânicos, entrelaçados (origem, energia). É o
 único elemento gráfico recorrente da marca e aparece sempre igual — mesmo
 ângulo, mesmo gradiente — em todos os pontos de contato.
 
