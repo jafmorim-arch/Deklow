@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  ::selection {
+    background-color: #5b7cff;
+    color: #f5f6fa;
+  }
+}
+
+@layer utilities {
+  /* Texto com preenchimento em gradiente — reservado a elementos gráficos/destaques, nunca ao wordmark */
+  .text-gradient {
+    background: linear-gradient(135deg, #1b2a8c 0%, #5b7cff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
