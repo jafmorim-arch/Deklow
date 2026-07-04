@@ -61,53 +61,54 @@ Confiante, moderno, direto e acessível.
 | Papel | Nome | HEX | RGB |
 |---|---|---|---|
 | Primária | Navy | `#0B1130` | `11, 17, 48` |
-| Destaque | Indigo Elétrico | `#4A5FFF` | `74, 95, 255` |
+| Destaque (gradiente) | Indigo Profundo → Indigo Elétrico | `#1B2A8C` → `#5B7CFF` | `27, 42, 140` → `91, 124, 255` |
 | Fundo | Preto Azulado | `#06070C` | `6, 7, 12` |
 | Texto claro | Off-White | `#F5F6FA` | `245, 246, 250` |
 
-O indigo elétrico (`#4A5FFF`) é o "pop" da marca: usado no símbolo, na segunda
-metade do nome ("**low**") e em detalhes de destaque — nunca como cor de fundo
-extensa nem como cor de texto corrido. O fundo escuro (`#06070C`) é o ambiente
-preferencial da marca (site, redes sociais, apresentações); navy (`#0B1130`)
-é usado como cor de texto/elementos em composições sobre fundo claro.
+O símbolo usa um gradiente de indigo profundo (`#1B2A8C`) a indigo elétrico
+(`#5B7CFF`) — é o único elemento com gradiente da marca, reservado
+exclusivamente à seta. O wordmark é sempre uma cor sólida (nunca gradiente):
+off-white sobre fundo escuro, navy sobre fundo claro. O fundo escuro
+(`#06070C`) é o ambiente preferencial da marca (site, redes sociais,
+apresentações).
 
 ## 6. Tipografia
 
-- **Manrope** (600–800) — wordmark e títulos. Geométrica, moderna, boa
-  legibilidade em telas, transmite leveza sem perder solidez.
+- **Archivo Black** — wordmark. Peso único (black), geométrica e condensada,
+  toda em caixa alta. É a fonte que carrega a "voz" visual da marca — pesada,
+  direta, sem sussurro.
 - **Inter** (400–600) — texto corrido e interface. Alta legibilidade em
-  qualquer tamanho.
+  qualquer tamanho, contraste deliberado com o peso do wordmark.
 
 Para peças finais de impressão/produção, recomenda-se converter o wordmark em
 curvas (outline) para garantir renderização idêntica em qualquer ambiente.
 
 ## 7. Símbolo
 
-O símbolo é a letra **D** — inicial da marca — desenhada como uma forma sólida
-e geométrica, com um fragmento do canto superior direito que se rompe e
-ascende, destacado na cor de indigo `#4A5FFF`. É a "decolagem" lida
-literalmente na própria letra: um pedaço da marca que se solta e sobe, sem
-recorrer a ícone literal de foguete ou avião.
+O símbolo é uma seta ascendente sólida, em gradiente indigo, saindo de um
+feixe de linhas finas — como penas ou um rastro — que se abre para trás e
+para baixo. A seta é o "decolar" em movimento; as linhas são o impulso que a
+antecede, dando à marca uma sensação orgânica junto da geometria dura da
+seta. Nunca ícone literal de foguete ou avião — apenas a sugestão de
+movimento e ascensão.
 
-O contraste é proposital: a massa sólida do D transmite solidez e presença
-(poder); o fragmento solto, um único elemento de cor viva rompendo a forma,
-gera movimento e chama atenção. É o único elemento gráfico recorrente da
-marca e aparece sempre igual — mesma forma, mesmo corte — em todos os pontos
-de contato.
+O contraste é proposital: a seta é sólida, angular, direta (confiança); as
+linhas finas são orgânicas, translúcidas, em leque (energia, movimento). É o
+único elemento gráfico recorrente da marca e aparece sempre igual — mesmo
+ângulo, mesmo gradiente — em todos os pontos de contato.
 
 ## 8. Logotipo — versões e uso
 
 ```
 assets/logo/
-  icon-on-dark.svg           símbolo isolado — D off-white + fragmento indigo, fundo transparente escuro
-  icon-on-light.svg          símbolo isolado — D navy + fragmento indigo, fundo transparente claro
+  icon.svg                   símbolo isolado, gradiente indigo, fundo transparente (funciona em claro e escuro)
   icon-mono-white.svg        símbolo isolado, monocromático branco
   icon-mono-black.svg        símbolo isolado, monocromático navy
-  favicon.svg                símbolo em badge navy arredondado, para favicon/avatar (contido, sem sangria)
-  logo-horizontal-dark.svg   logotipo principal — "Dek" off-white + "low" indigo, fundo escuro
-  logo-horizontal-light.svg  logotipo principal — "Dek" navy + "low" indigo, fundo claro
+  favicon.svg                símbolo em badge escuro arredondado, para favicon/avatar (contido, sem sangria)
+  logo-horizontal-dark.svg   logotipo principal — símbolo + "DEKLOW" off-white, fundo escuro
+  logo-horizontal-light.svg  logotipo principal — símbolo + "DEKLOW" navy, fundo claro
   logo-mono-white.svg        logotipo monocromático branco (uso especial, fundo escuro)
-  logo-mono-black.svg        logotipo monocromático navy/preto (uso especial, fundo claro)
+  logo-mono-black.svg        logotipo monocromático navy (uso especial, fundo claro)
 brand/
   showcase.html              referência visual: posicionamento, paleta, logotipo, mockups
   BRAND.md                   este arquivo
@@ -117,14 +118,17 @@ brand/
 
 - Área de proteção mínima ao redor do símbolo: a altura do próprio símbolo, em
   todos os lados.
-- Nunca recolorir o fragmento — é sempre `#4A5FFF` (ou monocromático
-  branco/navy nas versões dedicadas). Use `icon-on-dark.svg` sobre fundos
-  escuros e `icon-on-light.svg` sobre fundos claros.
+- O gradiente do símbolo é fixo (`#1B2A8C` → `#5B7CFF`) — não recolorir, não
+  trocar por cor chapada fora das versões monocromáticas dedicadas.
+- `icon.svg` funciona tanto em fundo claro quanto escuro (o gradiente já tem
+  contraste suficiente nos dois casos); use as versões mono para bordado,
+  carimbo ou aplicações de cor única.
 - Em fundo escuro, use `logo-horizontal-dark.svg`; em fundo claro, use
   `logo-horizontal-light.svg`. Nunca combine texto navy sobre fundo escuro ou
-  texto off-white sobre fundo claro — usar sempre a versão com contraste correto.
-  Use as versões monocromáticas para bordado, carimbo ou aplicações de cor única.
-- Não distorcer, rotacionar, aplicar sombra, gradiente ou contorno ao símbolo
-  ou ao wordmark.
+  texto off-white sobre fundo claro.
+- O wordmark é sempre caixa alta, sempre Archivo Black, sempre cor sólida —
+  nunca dividir o nome em duas cores, nunca aplicar gradiente ao texto.
+- Não distorcer, rotacionar ou aplicar sombra/contorno ao símbolo ou ao
+  wordmark.
 - Tamanho mínimo recomendado: símbolo isolado a partir de 24px; logotipo
   horizontal a partir de 96px de largura.

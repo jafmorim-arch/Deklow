@@ -6,7 +6,7 @@
 <title>Deklow — Identidade de Marca</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#06070C;
@@ -15,6 +15,8 @@
     --navy:#0B1130;
     --white:#F5F6FA;
     --accent:#4A5FFF;
+    --grad-a:#1B2A8C;
+    --grad-b:#5B7CFF;
     --line: rgba(245,246,250,0.08);
     --muted: rgba(245,246,250,0.55);
   }
@@ -31,16 +33,15 @@
     text-align:center;
     background:radial-gradient(ellipse at 50% 0%, rgba(74,95,255,0.16), transparent 60%);
   }
-  header.hero .mark{margin-bottom:32px;display:flex;align-items:center;justify-content:center;gap:18px;}
-  header.hero .mark svg{width:56px;height:56px;}
-  header.hero .mark .word{font-family:'Manrope';font-weight:800;font-size:44px;letter-spacing:-1px;}
-  header.hero .mark .word .low{color:var(--accent);}
+  header.hero .mark{margin-bottom:32px;display:flex;align-items:center;justify-content:center;gap:16px;}
+  header.hero .mark svg{width:64px;height:64px;}
+  header.hero .mark .word{font-family:'Archivo Black';font-size:38px;letter-spacing:0.5px;}
   header.hero .eyebrow{
     font-size:12px;letter-spacing:4px;font-weight:600;text-transform:uppercase;
     color:var(--accent);margin:0 0 18px;
   }
   header.hero h1{
-    font-family:'Manrope';font-size:38px;font-weight:700;letter-spacing:-0.5px;
+    font-size:38px;font-weight:700;letter-spacing:-0.5px;
     max-width:760px;margin:0 auto 20px;line-height:1.25;
   }
   header.hero p{
@@ -53,11 +54,11 @@
     color:var(--accent);margin:0 0 10px;
   }
   .section-title{
-    font-family:'Manrope';font-size:26px;font-weight:700;letter-spacing:-0.5px;margin:0 0 36px;
+    font-size:26px;font-weight:700;letter-spacing:-0.5px;margin:0 0 36px;
   }
   /* Slogans */
   .slogan-lead{
-    font-family:'Manrope';font-size:28px;font-weight:700;letter-spacing:-0.5px;
+    font-size:26px;font-weight:700;letter-spacing:-0.5px;
     line-height:1.4;margin:0 0 28px;
   }
   .slogan-lead .accent{color:var(--accent);}
@@ -70,13 +71,13 @@
   /* Pillars */
   .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
   .pillar{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 20px;}
-  .pillar .num{font-family:'Manrope';color:var(--accent);font-weight:700;font-size:13px;}
-  .pillar h3{font-family:'Manrope';font-size:17px;margin:10px 0 8px;font-weight:700;}
+  .pillar .num{color:var(--accent);font-weight:700;font-size:13px;}
+  .pillar h3{font-size:17px;margin:10px 0 8px;font-weight:700;}
   .pillar p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.5;}
   /* Palette */
   .swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
   .swatch{border-radius:14px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;height:120px;border:1px solid var(--line);}
-  .swatch .name{font-size:13px;font-weight:700;font-family:'Manrope';}
+  .swatch .name{font-size:13px;font-weight:700;}
   .swatch .hex{font-size:12px;font-family:monospace;opacity:0.8;margin-top:4px;}
   .swatch .rgb{font-size:11px;font-family:monospace;opacity:0.6;}
   /* Logo grid */
@@ -94,12 +95,10 @@
   .biz-card{width:340px;height:194px;border-radius:14px;padding:28px;position:relative;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,0.45);}
   .biz-card.front{background:var(--bg);border:1px solid var(--line);}
   .biz-card.back{background:var(--white);color:var(--navy);}
-  .biz-card .bc-icon{position:absolute;top:26px;left:28px;width:30px;height:30px;}
-  .biz-card .bc-word{position:absolute;top:30px;left:66px;font-family:'Manrope';font-weight:800;font-size:16px;letter-spacing:-0.3px;}
+  .biz-card .bc-icon{position:absolute;top:26px;left:28px;width:28px;height:28px;}
+  .biz-card .bc-word{position:absolute;top:28px;left:64px;font-family:'Archivo Black';font-size:15px;letter-spacing:0.3px;}
   .biz-card.front .bc-word{color:var(--white);}
-  .biz-card.front .bc-word .low{color:var(--accent);}
   .biz-card.back .bc-word{color:var(--navy);}
-  .biz-card.back .bc-word .low{color:var(--accent);}
   .biz-card.front .bc-name{position:absolute;bottom:30px;left:28px;font-size:16px;font-weight:600;}
   .biz-card.front .bc-role{position:absolute;bottom:14px;left:28px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);}
   .biz-card.back .bc-tag{position:absolute;top:92px;left:28px;font-size:13px;font-weight:600;letter-spacing:-0.2px;max-width:240px;line-height:1.45;color:rgba(11,17,48,0.75);}
@@ -111,9 +110,8 @@
     border:1px solid var(--line);position:relative;display:flex;align-items:center;padding:0 56px;
   }
   .social-cover .sc-lockup{display:flex;align-items:center;gap:16px;}
-  .social-cover .sc-lockup svg{width:44px;height:44px;}
-  .social-cover .sc-lockup .word{font-family:'Manrope';font-weight:800;font-size:32px;letter-spacing:-0.5px;}
-  .social-cover .sc-lockup .word .low{color:var(--accent);}
+  .social-cover .sc-lockup svg{width:48px;height:48px;}
+  .social-cover .sc-lockup .word{font-family:'Archivo Black';font-size:28px;letter-spacing:0.3px;}
   .social-cover .sc-tag{position:absolute;bottom:32px;left:56px;font-size:14px;color:var(--muted);}
   /* Favicon scale */
   .fav-scale{display:flex;align-items:center;gap:48px;flex-wrap:wrap;justify-content:center;padding:20px 0;}
@@ -127,7 +125,7 @@
   .tone-box{border-radius:14px;padding:26px;border:1px solid var(--line);}
   .tone-box.do{background:rgba(74,95,255,0.08);}
   .tone-box.dont{background:var(--panel);}
-  .tone-box h4{font-family:'Manrope';margin:0 0 12px;font-size:15px;}
+  .tone-box h4{margin:0 0 12px;font-size:15px;}
   .tone-box.do h4{color:var(--accent);}
   .tone-box.dont h4{color:var(--muted);}
   .tone-box ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--muted);line-height:1.9;}
@@ -142,14 +140,22 @@
 
 <header class="hero">
   <div class="mark">
-    <svg viewBox="-15 -22 130 130" aria-hidden="true">
-      <path fill-rule="evenodd" fill="#F5F6FA" d="
-        M20,14 H42 C70,14 88,30 88,50 C88,72 70,86 42,86 H20 Z
-        M34,29 H43 C55,29 66,39 66,50 C66,61 55,71 43,71 H34 Z
-        M62,16 L100,16 L100,44 Z"/>
-      <polygon points="72,-2 110,-2 110,26" fill="#4A5FFF"/>
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="heroGrad" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#1B2A8C"/>
+          <stop offset="1" stop-color="#5B7CFF"/>
+        </linearGradient>
+      </defs>
+      <path d="M40,80 C20,78 8,62 14,44" fill="none" stroke="url(#heroGrad)" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+      <path d="M40,74 C24,70 14,56 20,40" fill="none" stroke="url(#heroGrad)" stroke-width="3.4" stroke-linecap="round" opacity="0.65"/>
+      <path d="M40,68 C28,62 22,50 28,38" fill="none" stroke="url(#heroGrad)" stroke-width="3.8" stroke-linecap="round" opacity="0.9"/>
+      <g transform="translate(52,55) rotate(45)">
+        <rect x="-8" y="-46" width="16" height="52" fill="url(#heroGrad)"/>
+        <polygon points="-20,-46 20,-46 0,-80" fill="url(#heroGrad)"/>
+      </g>
     </svg>
-    <span class="word">Dek<span class="low">low</span></span>
+    <span class="word">DEKLOW</span>
   </div>
   <p class="eyebrow">Identidade de Marca</p>
   <h1>Tecnologia que faz seu negócio decolar.</h1>
@@ -217,9 +223,9 @@
         <span class="name">Navy</span>
         <div><span class="hex">#0B1130</span><br/><span class="rgb">11, 17, 48</span></div>
       </div>
-      <div class="swatch" style="background:#4A5FFF;">
-        <span class="name">Indigo Elétrico</span>
-        <div><span class="hex">#4A5FFF</span><br/><span class="rgb">74, 95, 255</span></div>
+      <div class="swatch" style="background:linear-gradient(135deg,#1B2A8C,#5B7CFF);">
+        <span class="name">Gradiente do Símbolo</span>
+        <div><span class="hex">#1B2A8C → #5B7CFF</span></div>
       </div>
       <div class="swatch" style="background:#06070C;border:1px solid var(--line);">
         <span class="name">Preto Azulado</span>
@@ -253,18 +259,18 @@
     <div class="grid-2">
       <div class="panel dark">
         <div class="icon-row">
-          <div class="item"><div id="icon-on-dark" style="width:90px;height:90px;"></div><span>Cor de destaque</span></div>
+          <div class="item"><div id="icon-color-dark" style="width:90px;height:90px;"></div><span>Gradiente (funciona nos dois fundos)</span></div>
           <div class="item"><div id="icon-white" style="width:90px;height:90px;"></div><span>Monocromático branco</span></div>
         </div>
       </div>
       <div class="panel light">
         <div class="icon-row">
-          <div class="item"><div id="icon-on-light" style="width:90px;height:90px;"></div><span>Cor de destaque</span></div>
+          <div class="item"><div id="icon-color-light" style="width:90px;height:90px;"></div><span>Gradiente</span></div>
           <div class="item"><div id="icon-black" style="width:90px;height:90px;"></div><span>Monocromático navy</span></div>
         </div>
       </div>
     </div>
-    <p class="caption">A letra D da marca, sólida e geométrica, com um fragmento de canto que se rompe e ascende — a decolagem lida na própria letra, sem ícone literal de foguete ou avião.</p>
+    <p class="caption">Seta ascendente em gradiente saindo de um feixe de linhas finas — o impulso antes da decolagem. Sem ícone literal de foguete ou avião.</p>
   </section>
 
   <section>
@@ -273,13 +279,13 @@
     <div class="cards">
       <div class="biz-card front">
         <div class="bc-icon" id="bc-icon-front"></div>
-        <div class="bc-word">Dek<span class="low">low</span></div>
+        <div class="bc-word">DEKLOW</div>
         <div class="bc-name">Rafael Andrade</div>
         <div class="bc-role">Founder &amp; Estratégia Digital</div>
       </div>
       <div class="biz-card back">
         <div class="bc-icon" id="bc-icon-back"></div>
-        <div class="bc-word">Dek<span class="low">low</span></div>
+        <div class="bc-word">DEKLOW</div>
         <div class="bc-tag">Tecnologia que faz seu negócio decolar.</div>
         <div class="bc-contact">contato@deklow.com<br/>deklow.com &nbsp;·&nbsp; Brasil — Remoto</div>
       </div>
@@ -291,14 +297,22 @@
     <h2 class="section-title">Capa de Rede Social</h2>
     <div class="social-cover">
       <div class="sc-lockup">
-        <svg viewBox="-15 -22 130 130" aria-hidden="true">
-          <path fill-rule="evenodd" fill="#F5F6FA" d="
-            M20,14 H42 C70,14 88,30 88,50 C88,72 70,86 42,86 H20 Z
-            M34,29 H43 C55,29 66,39 66,50 C66,61 55,71 43,71 H34 Z
-            M62,16 L100,16 L100,44 Z"/>
-          <polygon points="72,-2 110,-2 110,26" fill="#4A5FFF"/>
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <linearGradient id="scGrad" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#1B2A8C"/>
+              <stop offset="1" stop-color="#5B7CFF"/>
+            </linearGradient>
+          </defs>
+          <path d="M40,80 C20,78 8,62 14,44" fill="none" stroke="url(#scGrad)" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+          <path d="M40,74 C24,70 14,56 20,40" fill="none" stroke="url(#scGrad)" stroke-width="3.4" stroke-linecap="round" opacity="0.65"/>
+          <path d="M40,68 C28,62 22,50 28,38" fill="none" stroke="url(#scGrad)" stroke-width="3.8" stroke-linecap="round" opacity="0.9"/>
+          <g transform="translate(52,55) rotate(45)">
+            <rect x="-8" y="-46" width="16" height="52" fill="url(#scGrad)"/>
+            <polygon points="-20,-46 20,-46 0,-80" fill="url(#scGrad)"/>
+          </g>
         </svg>
-        <span class="word">Dek<span class="low">low</span></span>
+        <span class="word">DEKLOW</span>
       </div>
       <span class="sc-tag">Tecnologia que faz seu negócio decolar.</span>
     </div>
@@ -319,47 +333,70 @@
 
 </div>
 
-<footer>Deklow — Identidade de Marca · v1</footer>
+<footer>Deklow — Identidade de Marca · v2</footer>
 
 <script>
-const ICON = (dColor, shardColor) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -22 130 130" width="100%" height="100%">
-  <path fill-rule="evenodd" fill="${dColor}" d="
-    M20,14 H42 C70,14 88,30 88,50 C88,72 70,86 42,86 H20 Z
-    M34,29 H43 C55,29 66,39 66,50 C66,61 55,71 43,71 H34 Z
-    M62,16 L100,16 L100,44 Z"/>
-  <polygon points="72,-2 110,-2 110,26" fill="${shardColor}"/>
+const ICON = (color, id) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad${id}" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="${color === 'grad' ? '#1B2A8C' : color}"/>
+      <stop offset="1" stop-color="${color === 'grad' ? '#5B7CFF' : color}"/>
+    </linearGradient>
+  </defs>
+  <path d="M40,80 C20,78 8,62 14,44" fill="none" stroke="url(#grad${id})" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <path d="M40,74 C24,70 14,56 20,40" fill="none" stroke="url(#grad${id})" stroke-width="3.4" stroke-linecap="round" opacity="0.65"/>
+  <path d="M40,68 C28,62 22,50 28,38" fill="none" stroke="url(#grad${id})" stroke-width="3.8" stroke-linecap="round" opacity="0.9"/>
+  <g transform="translate(52,55) rotate(45)">
+    <rect x="-8" y="-46" width="16" height="52" fill="url(#grad${id})"/>
+    <polygon points="-20,-46 20,-46 0,-80" fill="url(#grad${id})"/>
+  </g>
 </svg>`;
 
 const FAVICON = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
-  <rect x="0" y="0" width="100" height="100" rx="22" fill="#0B1130"/>
-  <path fill-rule="evenodd" fill="#F5F6FA" d="
-    M26,18 H44 C68,18 84,32 84,50 C84,68 68,82 44,82 H26 Z
-    M38,31 H46 C56,31 66,40 66,50 C66,60 56,69 46,69 H38 Z
-    M62,20 L92,20 L92,44 Z"/>
-  <polygon points="74,6 98,6 98,26" fill="#4A5FFF"/>
+  <defs>
+    <linearGradient id="favGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#1B2A8C"/>
+      <stop offset="1" stop-color="#5B7CFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="100" height="100" rx="22" fill="#06070C"/>
+  <path d="M42,78 C26,76 16,64 21,50" fill="none" stroke="url(#favGrad)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <path d="M42,73 C29,70 21,59 26,46" fill="none" stroke="url(#favGrad)" stroke-width="3.4" stroke-linecap="round" opacity="0.75"/>
+  <g transform="translate(55,52) rotate(45)">
+    <rect x="-7" y="-38" width="14" height="42" fill="url(#favGrad)"/>
+    <polygon points="-17,-38 17,-38 0,-66" fill="url(#favGrad)"/>
+  </g>
 </svg>`;
 
-const LOCKUP = (dekColor) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -10 300 100" width="100%" height="auto">
-  <path fill-rule="evenodd" fill="${dekColor}" d="
-    M8,10 H24 C42,10 54,21 54,36 C54,52 42,63 24,63 H8 Z
-    M18,20 H25 C33,20 40,27 40,36 C40,45 33,52 25,52 H18 Z
-    M42,11 L68,11 L68,30 Z"/>
-  <polygon points="49,-2 75,-2 75,17" fill="#4A5FFF"/>
-  <text x="86" y="52" font-family="Manrope, sans-serif" font-weight="800" font-size="40" letter-spacing="-0.5">
-    <tspan fill="${dekColor}">Dek</tspan><tspan fill="#4A5FFF">low</tspan>
-  </text>
+const LOCKUP = (textColor, id) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 100" width="100%" height="auto">
+  <defs>
+    <linearGradient id="lockGrad${id}" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#1B2A8C"/>
+      <stop offset="1" stop-color="#5B7CFF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2,2) scale(0.96)">
+    <path d="M40,80 C20,78 8,62 14,44" fill="none" stroke="url(#lockGrad${id})" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <path d="M40,74 C24,70 14,56 20,40" fill="none" stroke="url(#lockGrad${id})" stroke-width="3.4" stroke-linecap="round" opacity="0.65"/>
+    <path d="M40,68 C28,62 22,50 28,38" fill="none" stroke="url(#lockGrad${id})" stroke-width="3.8" stroke-linecap="round" opacity="0.9"/>
+    <g transform="translate(52,55) rotate(45)">
+      <rect x="-8" y="-46" width="16" height="52" fill="url(#lockGrad${id})"/>
+      <polygon points="-20,-46 20,-46 0,-80" fill="url(#lockGrad${id})"/>
+    </g>
+  </g>
+  <text x="112" y="68" font-family="'Archivo Black', sans-serif" font-size="52" letter-spacing="0.5" fill="${textColor}">DEKLOW</text>
 </svg>`;
 
-document.getElementById('logo-dark-slot').innerHTML = LOCKUP('#F5F6FA');
-document.getElementById('logo-light-slot').innerHTML = LOCKUP('#0B1130');
+document.getElementById('logo-dark-slot').innerHTML = LOCKUP('#F5F6FA', 'ld');
+document.getElementById('logo-light-slot').innerHTML = LOCKUP('#0B1130', 'll');
 
-document.getElementById('icon-on-dark').innerHTML = ICON('#F5F6FA', '#4A5FFF');
-document.getElementById('icon-on-light').innerHTML = ICON('#0B1130', '#4A5FFF');
-document.getElementById('icon-white').innerHTML = ICON('#FFFFFF', '#FFFFFF');
-document.getElementById('icon-black').innerHTML = ICON('#0B1130', '#0B1130');
+document.getElementById('icon-color-dark').innerHTML = ICON('grad', 'cd');
+document.getElementById('icon-color-light').innerHTML = ICON('grad', 'cl');
+document.getElementById('icon-white').innerHTML = ICON('#FFFFFF', 'w');
+document.getElementById('icon-black').innerHTML = ICON('#0B1130', 'b');
 
-document.getElementById('bc-icon-front').innerHTML = ICON('#F5F6FA', '#4A5FFF');
-document.getElementById('bc-icon-back').innerHTML = ICON('#0B1130', '#4A5FFF');
+document.getElementById('bc-icon-front').innerHTML = ICON('grad', 'bf');
+document.getElementById('bc-icon-back').innerHTML = ICON('grad', 'bb');
 
 document.getElementById('fav-32').innerHTML = FAVICON;
 document.getElementById('fav-24').innerHTML = FAVICON;
