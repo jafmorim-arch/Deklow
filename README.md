@@ -1,10 +1,13 @@
 # Deklow
 
-Custom websites & applications.
+Tecnologia que faz seu negócio decolar. Sites e aplicativos sob medida para
+empreendedores e pequenas/médias empresas.
 
-## Brand
+## Marca
 
-The brand identity concept — logo, monogram, color system, and usage guidelines —
-lives in [`brand/`](brand/BRAND.md). Open [`brand/showcase.html`](brand/showcase.html)
-in a browser for a visual overview (primary logo, dark variant, icon, business card
-mockup, favicon at scale). Vector source files are in [`assets/logo/`](assets/logo/).
+O manual de marca completo — posicionamento, slogan, pilares, tom de voz,
+paleta de cores e uso do logotipo — está em [`brand/BRAND.md`](brand/BRAND.md).
+Abra [`brand/showcase.html`](brand/showcase.html) no navegador para uma visão
+visual completa (logotipo em fundo claro/escuro, símbolo isolado, monocromia,
+cartão de visita, capa de rede social e favicon em escala). Os arquivos
+vetoriais estão em [`assets/logo/`](assets/logo/).

@@ -1,11 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <defs>
-    <clipPath id="badgeClip">
-      <rect x="6" y="6" width="88" height="88" rx="20" />
-    </clipPath>
-  </defs>
-  <rect x="6" y="6" width="88" height="88" rx="20" fill="#0B0F19" />
-  <polygon points="58,6 94,6 94,42" fill="#2E5EFF" clip-path="url(#badgeClip)" />
-  <text x="45" y="67" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="800"
-        font-size="48" letter-spacing="-1" fill="#F6F5F1" text-anchor="middle">D</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" width="110" height="110">
+  <title>Deklow — símbolo</title>
+  <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
