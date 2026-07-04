@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -22 130 130" width="110" height="110">
+  <title>Deklow — símbolo</title>
+  <path fill-rule="evenodd" fill="#F5F6FA" d="
+    M20,14 H42 C70,14 88,30 88,50 C88,72 70,86 42,86 H20 Z
+    M34,29 H43 C55,29 66,39 66,50 C66,61 55,71 43,71 H34 Z
+    M62,16 L100,16 L100,44 Z"/>
+  <polygon points="72,-2 110,-2 110,26" fill="#4A5FFF"/>
+</svg>

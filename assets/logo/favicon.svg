@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" width="90" height="90">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
   <title>Deklow — favicon</title>
-  <rect x="0" y="0" width="90" height="90" rx="20" fill="#06070C"/>
-  <g transform="translate(14,16) scale(0.6)">
-    <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-    <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-    <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
+  <rect x="0" y="0" width="100" height="100" rx="22" fill="#0B1130"/>
+  <path fill-rule="evenodd" fill="#F5F6FA" d="
+    M26,18 H44 C68,18 84,32 84,50 C84,68 68,82 44,82 H26 Z
+    M38,31 H46 C56,31 66,40 66,50 C66,60 56,69 46,69 H38 Z
+    M62,20 L92,20 L92,44 Z"/>
+  <polygon points="74,6 98,6 98,26" fill="#4A5FFF"/>
 </svg>

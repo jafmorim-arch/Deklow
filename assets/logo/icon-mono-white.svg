@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" width="110" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -22 130 130" width="110" height="110">
   <title>Deklow — símbolo monocromático (branco)</title>
-  <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
-  <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
-  <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill-rule="evenodd" fill="#FFFFFF" d="
+    M20,14 H42 C70,14 88,30 88,50 C88,72 70,86 42,86 H20 Z
+    M34,29 H43 C55,29 66,39 66,50 C66,61 55,71 43,71 H34 Z
+    M62,16 L100,16 L100,44 Z"/>
+  <polygon points="72,-2 110,-2 110,26" fill="#FFFFFF"/>
 </svg>

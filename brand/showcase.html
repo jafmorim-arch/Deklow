@@ -142,10 +142,12 @@
 
 <header class="hero">
   <div class="mark">
-    <svg viewBox="0 0 110 110" aria-hidden="true">
-      <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-      <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-      <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <svg viewBox="-15 -22 130 130" aria-hidden="true">
+      <path fill-rule="evenodd" fill="#F5F6FA" d="
+        M20,14 H42 C70,14 88,30 88,50 C88,72 70,86 42,86 H20 Z
+        M34,29 H43 C55,29 66,39 66,50 C66,61 55,71 43,71 H34 Z
+        M62,16 L100,16 L100,44 Z"/>
+      <polygon points="72,-2 110,-2 110,26" fill="#4A5FFF"/>
     </svg>
     <span class="word">Dek<span class="low">low</span></span>
   </div>
@@ -251,17 +253,18 @@
     <div class="grid-2">
       <div class="panel dark">
         <div class="icon-row">
-          <div class="item"><div id="icon-color" style="width:90px;height:90px;"></div><span>Cor de destaque</span></div>
+          <div class="item"><div id="icon-on-dark" style="width:90px;height:90px;"></div><span>Cor de destaque</span></div>
           <div class="item"><div id="icon-white" style="width:90px;height:90px;"></div><span>Monocromático branco</span></div>
         </div>
       </div>
       <div class="panel light">
         <div class="icon-row">
+          <div class="item"><div id="icon-on-light" style="width:90px;height:90px;"></div><span>Cor de destaque</span></div>
           <div class="item"><div id="icon-black" style="width:90px;height:90px;"></div><span>Monocromático navy</span></div>
         </div>
       </div>
     </div>
-    <p class="caption">Traço único e contínuo: um laço que ascende até uma seta — a decolagem em forma pura, sem ícone literal de foguete ou avião.</p>
+    <p class="caption">A letra D da marca, sólida e geométrica, com um fragmento de canto que se rompe e ascende — a decolagem lida na própria letra, sem ícone literal de foguete ou avião.</p>
   </section>
 
   <section>
@@ -288,10 +291,12 @@
     <h2 class="section-title">Capa de Rede Social</h2>
     <div class="social-cover">
       <div class="sc-lockup">
-        <svg viewBox="0 0 110 110" aria-hidden="true">
-          <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-          <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-          <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <svg viewBox="-15 -22 130 130" aria-hidden="true">
+          <path fill-rule="evenodd" fill="#F5F6FA" d="
+            M20,14 H42 C70,14 88,30 88,50 C88,72 70,86 42,86 H20 Z
+            M34,29 H43 C55,29 66,39 66,50 C66,61 55,71 43,71 H34 Z
+            M62,16 L100,16 L100,44 Z"/>
+          <polygon points="72,-2 110,-2 110,26" fill="#4A5FFF"/>
         </svg>
         <span class="word">Dek<span class="low">low</span></span>
       </div>
@@ -317,28 +322,30 @@
 <footer>Deklow — Identidade de Marca · v1</footer>
 
 <script>
-const ICON = (stroke) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" width="100%" height="100%">
-  <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="${stroke}" stroke-width="7" stroke-linecap="round"/>
-  <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="${stroke}" stroke-width="7" stroke-linecap="round"/>
-  <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="${stroke}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+const ICON = (dColor, shardColor) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -22 130 130" width="100%" height="100%">
+  <path fill-rule="evenodd" fill="${dColor}" d="
+    M20,14 H42 C70,14 88,30 88,50 C88,72 70,86 42,86 H20 Z
+    M34,29 H43 C55,29 66,39 66,50 C66,61 55,71 43,71 H34 Z
+    M62,16 L100,16 L100,44 Z"/>
+  <polygon points="72,-2 110,-2 110,26" fill="${shardColor}"/>
 </svg>`;
 
-const FAVICON = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" width="100%" height="100%">
-  <rect x="0" y="0" width="90" height="90" rx="20" fill="#06070C"/>
-  <g transform="translate(14,16) scale(0.6)">
-    <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-    <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-    <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
+const FAVICON = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect x="0" y="0" width="100" height="100" rx="22" fill="#0B1130"/>
+  <path fill-rule="evenodd" fill="#F5F6FA" d="
+    M26,18 H44 C68,18 84,32 84,50 C84,68 68,82 44,82 H26 Z
+    M38,31 H46 C56,31 66,40 66,50 C66,60 56,69 46,69 H38 Z
+    M62,20 L92,20 L92,44 Z"/>
+  <polygon points="74,6 98,6 98,26" fill="#4A5FFF"/>
 </svg>`;
 
-const LOCKUP = (dekColor) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="100%" height="auto">
-  <g transform="translate(4,4) scale(0.6)">
-    <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-    <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-    <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <text x="78" y="56" font-family="Manrope, sans-serif" font-weight="800" font-size="42" letter-spacing="-0.5">
+const LOCKUP = (dekColor) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -10 300 100" width="100%" height="auto">
+  <path fill-rule="evenodd" fill="${dekColor}" d="
+    M8,10 H24 C42,10 54,21 54,36 C54,52 42,63 24,63 H8 Z
+    M18,20 H25 C33,20 40,27 40,36 C40,45 33,52 25,52 H18 Z
+    M42,11 L68,11 L68,30 Z"/>
+  <polygon points="49,-2 75,-2 75,17" fill="#4A5FFF"/>
+  <text x="86" y="52" font-family="Manrope, sans-serif" font-weight="800" font-size="40" letter-spacing="-0.5">
     <tspan fill="${dekColor}">Dek</tspan><tspan fill="#4A5FFF">low</tspan>
   </text>
 </svg>`;
@@ -346,12 +353,13 @@ const LOCKUP = (dekColor) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0
 document.getElementById('logo-dark-slot').innerHTML = LOCKUP('#F5F6FA');
 document.getElementById('logo-light-slot').innerHTML = LOCKUP('#0B1130');
 
-document.getElementById('icon-color').innerHTML = ICON('#4A5FFF');
-document.getElementById('icon-white').innerHTML = ICON('#FFFFFF');
-document.getElementById('icon-black').innerHTML = ICON('#0B1130');
+document.getElementById('icon-on-dark').innerHTML = ICON('#F5F6FA', '#4A5FFF');
+document.getElementById('icon-on-light').innerHTML = ICON('#0B1130', '#4A5FFF');
+document.getElementById('icon-white').innerHTML = ICON('#FFFFFF', '#FFFFFF');
+document.getElementById('icon-black').innerHTML = ICON('#0B1130', '#0B1130');
 
-document.getElementById('bc-icon-front').innerHTML = ICON('#4A5FFF');
-document.getElementById('bc-icon-back').innerHTML = ICON('#4A5FFF');
+document.getElementById('bc-icon-front').innerHTML = ICON('#F5F6FA', '#4A5FFF');
+document.getElementById('bc-icon-back').innerHTML = ICON('#0B1130', '#4A5FFF');
 
 document.getElementById('fav-32').innerHTML = FAVICON;
 document.getElementById('fav-24').innerHTML = FAVICON;

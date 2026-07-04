@@ -83,20 +83,27 @@ curvas (outline) para garantir renderização idêntica em qualquer ambiente.
 
 ## 7. Símbolo
 
-O símbolo é um traço único e contínuo: começa em um laço (ponto de partida,
-energia acumulada) e se estende em linha ascendente até uma seta — a
-"decolagem" em forma pura, sem recorrer a um foguete ou avião literal. É o
-único elemento gráfico recorrente da marca e aparece sempre igual, na cor de
-destaque `#4A5FFF`, em todos os pontos de contato.
+O símbolo é a letra **D** — inicial da marca — desenhada como uma forma sólida
+e geométrica, com um fragmento do canto superior direito que se rompe e
+ascende, destacado na cor de indigo `#4A5FFF`. É a "decolagem" lida
+literalmente na própria letra: um pedaço da marca que se solta e sobe, sem
+recorrer a ícone literal de foguete ou avião.
+
+O contraste é proposital: a massa sólida do D transmite solidez e presença
+(poder); o fragmento solto, um único elemento de cor viva rompendo a forma,
+gera movimento e chama atenção. É o único elemento gráfico recorrente da
+marca e aparece sempre igual — mesma forma, mesmo corte — em todos os pontos
+de contato.
 
 ## 8. Logotipo — versões e uso
 
 ```
 assets/logo/
-  icon.svg                   símbolo isolado, cor de destaque, fundo transparente
-  icon-mono-white.svg        símbolo isolado, monocromático branco (fundo escuro)
-  icon-mono-black.svg        símbolo isolado, monocromático navy (fundo claro)
-  favicon.svg                símbolo em badge escuro arredondado, para favicon/avatar
+  icon-on-dark.svg           símbolo isolado — D off-white + fragmento indigo, fundo transparente escuro
+  icon-on-light.svg          símbolo isolado — D navy + fragmento indigo, fundo transparente claro
+  icon-mono-white.svg        símbolo isolado, monocromático branco
+  icon-mono-black.svg        símbolo isolado, monocromático navy
+  favicon.svg                símbolo em badge navy arredondado, para favicon/avatar (contido, sem sangria)
   logo-horizontal-dark.svg   logotipo principal — "Dek" off-white + "low" indigo, fundo escuro
   logo-horizontal-light.svg  logotipo principal — "Dek" navy + "low" indigo, fundo claro
   logo-mono-white.svg        logotipo monocromático branco (uso especial, fundo escuro)
@@ -110,8 +117,9 @@ brand/
 
 - Área de proteção mínima ao redor do símbolo: a altura do próprio símbolo, em
   todos os lados.
-- Nunca recolorir o traço do símbolo — é sempre `#4A5FFF` (ou monocromático
-  branco/navy nas versões dedicadas).
+- Nunca recolorir o fragmento — é sempre `#4A5FFF` (ou monocromático
+  branco/navy nas versões dedicadas). Use `icon-on-dark.svg` sobre fundos
+  escuros e `icon-on-light.svg` sobre fundos claros.
 - Em fundo escuro, use `logo-horizontal-dark.svg`; em fundo claro, use
   `logo-horizontal-light.svg`. Nunca combine texto navy sobre fundo escuro ou
   texto off-white sobre fundo claro — usar sempre a versão com contraste correto.

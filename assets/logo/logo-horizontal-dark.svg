@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -10 300 100" width="300" height="100">
   <title>Deklow — logotipo horizontal, fundo escuro</title>
-  <g transform="translate(4,4) scale(0.6)">
-    <path d="M 20.7 72 A 20 20 0 1 1 48 44.7" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-    <path d="M 48 44.7 C 58 38, 68 32, 87 19" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round"/>
-    <path d="M 87 19 L 73 16 M 87 19 L 82 33" fill="none" stroke="#4A5FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <text x="78" y="56" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="42" letter-spacing="-0.5">
+  <path fill-rule="evenodd" fill="#F5F6FA" d="
+    M8,10 H24 C42,10 54,21 54,36 C54,52 42,63 24,63 H8 Z
+    M18,20 H25 C33,20 40,27 40,36 C40,45 33,52 25,52 H18 Z
+    M42,11 L68,11 L68,30 Z"/>
+  <polygon points="49,-2 75,-2 75,17" fill="#4A5FFF"/>
+  <text x="86" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="-0.5">
     <tspan fill="#F5F6FA">Dek</tspan><tspan fill="#4A5FFF">low</tspan>
   </text>
 </svg>
