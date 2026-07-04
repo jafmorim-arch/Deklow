@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="badgeClipFav">
+      <rect x="2" y="2" width="96" height="96" rx="24" />
+    </clipPath>
+    <linearGradient id="favGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B2A8C" />
+      <stop offset="100%" stop-color="#5B7CFF" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="96" height="96" rx="24" fill="#0B1130" />
+  <polygon points="62,2 98,2 98,38" fill="url(#favGradient)" clip-path="url(#badgeClipFav)" />
+  <text x="42" y="72" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="800"
+        font-size="58" letter-spacing="-1" fill="#F5F6FA" text-anchor="middle">D</text>
+</svg>
