@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Monitoramento</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .status-up {
+            color: green;
+            font-weight: bold;
+        }
+        .status-down {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dashboard de Monitoramento de Sites</h1>
+    <table>
+        <tr>
+            <th>Nome do Site</th>
+            <th>URL</th>
+            <th>Status</th>
+            <th>Tempo de Carregamento (ms)</th>
+        </tr>
+        <!-- Exemplo de linha, substitua com dados dinâmicos -->
+        <tr>
+            <td>Meu Site Provisório</td>
+            <td>https://<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Monitoramento</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .status-up {
+            color: green;
+            font-weight: bold;
+        }
+        .status-down {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dashboard de Monitoramento de Sites</h1>
+    <table>
+        <tr>
+            <th>Nome do Site</th>
+            <th>URL</th>
+            <th>Status</th>
+            <th>Tempo de Carregamento (ms)</th>
+        </tr>
+        <!-- Exemplo de linha, substitua com dados dinâmicos -->
+        <tr>
+            <td>Meu Site Provisório</td>
+            <td>https://<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Monitoramento</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .status-up {
+            color: green;
+            font-weight: bold;
+        }
+        .status-down {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dashboard de Monitoramento de Sites</h1>
+    <table>
+        <tr>
+            <th>Nome do Site</th>
+            <th>URL</th>
+            <th>Status</th>
+            <th>Tempo de Carregamento (ms)</th>
+        </tr>
+        <!-- Exemplo de linha, substitua com dados dinâmicos -->
+        <tr>
+            <td>Meu Site Provisório</td>
+            <td>https://deklow-preview.preview.emergentagent.com/?utm_source=share#inicio</td>
+            <td class="status-up">Online</td>
+            <td>230</td>
+        </tr>
+    </table>
+</body>
+</html>.com</td>
+            <td class="status-up">Online</td>
+            <td>230</td>
+        </tr>
+    </table>
+</body>
+</html>.com</td>
+            <td class="status-up">Online</td>
+            <td>230</td>
+        </tr>
+    </table>
+</body>
+</html>
