@@ -1,0 +1,21 @@
+export default {
+  async scheduled(event, env, ctx) {
+    const sites = [
+      { name: "Example", url: "https://deklow-preview.preview.emergentagent.com/?utm_source=share" },
+      // Adicione outros sites aqui
+    ];
+
+    for (const site of sites) {
+      try {
+        const start = Date.now();
+        const res = await fetch(site.url);
+        const duration = Date.now() - start;
+        // Salvar no banco de dados ou logar
+        console.log(${site.name} - Status: ${res.status}, Tempo: ${duration} ms);
+      } catch (e) {
+        // Logar falha
+        console.log(${site.name} - DOWN, e);
+      }
+    }
+  }
+};
