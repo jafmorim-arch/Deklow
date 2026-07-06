@@ -1,7 +1,7 @@
 export default {
   async scheduled(event, env, ctx) {
     const sites = [
-      { name: "Example", url: "https://example.com" },
+      { name: "Example", url: "https://deklow-preview.preview.emergentagent.com/?utm_source=share" },
       // Adicione outros sites aqui
     ];
 
